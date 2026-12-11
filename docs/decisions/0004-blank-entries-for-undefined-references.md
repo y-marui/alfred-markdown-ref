@@ -1,3 +1,6 @@
+---
+description: "ADR 0004: renumber every reference and emit a blank definition entry for undefined ones, so numbering stays contiguous and labels cannot collide."
+---
 # ADR 0004: Blank definition entries for undefined references
 
 ## Status

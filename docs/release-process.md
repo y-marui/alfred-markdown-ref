@@ -1,3 +1,6 @@
+---
+description: "How to cut, build, publish, and verify a Workflow release (tag-driven GitHub Actions, the local fallback script, checksum verification, and code-signing status)."
+---
 # Release Process
 
 `.github/workflows/release.yml` builds the packaged `.alfredworkflow` and

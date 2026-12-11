@@ -1,3 +1,6 @@
+---
+description: "ADR 0003: minimum Alfred and macOS versions and the decision to ship a Universal Action plus the mdref keyword as entry points, without a hotkey."
+---
 # ADR 0003: Compatibility and entry points
 
 ## Status

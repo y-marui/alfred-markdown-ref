@@ -1,3 +1,6 @@
+---
+description: "ADR 0005: accept Alfred auto-listing the mdref keyword as a second Universal Action, and distinguish the real one by renaming it to include (Selection)."
+---
 # ADR 0005: Live with the Universal Action / keyword duplicate listing
 
 ## Status
