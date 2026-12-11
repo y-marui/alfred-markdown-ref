@@ -1,3 +1,6 @@
+---
+description: "ADR 0006: route errors through a native Conditional node and a status variable in the workflow-variables JSON envelope instead of shelling out to osascript."
+---
 # ADR 0006: Route errors through a native Conditional node, not `osascript`
 
 ## Status

@@ -1,3 +1,6 @@
+---
+description: "Module and component structure of the Go Alfred workflow: the single entry binary and its workflow-variables output, the Universal Action and keyword triggers, directory roles, and dependencies."
+---
 # Architecture
 
 ## Overview

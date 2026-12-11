@@ -1,3 +1,6 @@
+---
+description: "ADR 0001: reimplement only the renumbering logic in Go (replacing the inline Python script) while keeping Alfred's native argument and clipboard nodes."
+---
 # ADR 0001: Reimplement in Go, keep Alfred's native argument/clipboard wiring
 
 ## Status

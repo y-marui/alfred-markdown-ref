@@ -1,3 +1,6 @@
+---
+description: "ADR 0002: renumber references in a single regexp pass from a precomputed mapping, avoiding the original two-phase placeholder replace and its collision risk."
+---
 # ADR 0002: Single-pass renumbering instead of the original's two-phase replace
 
 ## Status

@@ -1,3 +1,6 @@
+---
+description: "Normative specification of the Workflow's behavior: entry points, the reference renumbering rules and definitions block, privacy, failure behavior via status variable, accessibility, and architecture support."
+---
 # Alfred Workflow Specification
 
 ## Scope
